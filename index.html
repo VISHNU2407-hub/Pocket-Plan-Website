@@ -1,0 +1,379 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>PocketPlan — AI Task Manager &amp; Organizer</title>
+    <meta
+      name="description"
+      content="Turn screenshots, handwritten notes, and timetables into organized tasks with interactive Android home screen widgets and offline My Collection."
+    />
+    <link rel="icon" type="image/jpeg" href="./assets/logo.jpg" />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="./styles.css" />
+  </head>
+  <body>
+    <!-- Top Play Store-style Bar -->
+    <header class="topbar">
+      <div class="topbar-inner">
+        <a href="#top" class="brand">
+          <img src="./assets/logo.jpg" alt="PocketPlan logo" class="brand-icon" />
+          <span class="brand-text">PocketPlan</span>
+          <span class="brand-pill">Store Preview</span>
+        </a>
+        <div class="topbar-actions">
+          <button id="themeToggle" class="icon-btn" aria-label="Toggle dark mode" title="Toggle theme">
+            <span id="themeIcon">🌙</span>
+          </button>
+          <a href="https://github.com/VISHNU2407-hub/Pocket-Plan/releases/download/v1.0.0/PocketPlan.apk" class="top-install-btn">
+            Get APK
+          </a>
+        </div>
+      </div>
+    </header>
+
+    <main id="top" class="container">
+      <!-- App Hero Section (Play Store Style) -->
+      <section class="hero">
+        <div class="hero-main">
+          <img src="./assets/logo.jpg" alt="PocketPlan app icon" class="app-icon" />
+          <div class="hero-info">
+            <h1>PocketPlan</h1>
+            <p class="developer">PocketPlan Personal · Offline-first Productivity</p>
+            <p class="hero-sub">AI Vision Tasks · Interactive 4×4 Widgets · My Collection</p>
+
+            <div class="stats-row">
+              <div class="stat">
+                <span class="stat-value">v1.0.0</span>
+                <span class="stat-label">Preview Build</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat">
+                <span class="stat-value">52.0 MB</span>
+                <span class="stat-label">Release APK</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat">
+                <span class="stat-value">Android</span>
+                <span class="stat-label">Phone &amp; Widgets</span>
+              </div>
+              <div class="stat-divider"></div>
+              <div class="stat">
+                <span class="stat-value">Free</span>
+                <span class="stat-label">No ads · Local</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <div class="hero-cta-row">
+          <a
+            id="installBtn"
+            href="https://github.com/VISHNU2407-hub/Pocket-Plan/releases/download/v1.0.0/PocketPlan.apk"
+            class="install-btn"
+          >
+            <span class="install-icon">↓</span>
+            <span>Download APK</span>
+          </a>
+          <button id="shareBtn" class="outline-btn" type="button">
+            <span>↗</span>
+            <span>Share</span>
+          </button>
+          <button id="wishlistBtn" class="outline-btn" type="button">
+            <span id="wishlistIcon">♡</span>
+            <span id="wishlistText">Save</span>
+          </button>
+        </div>
+
+        <p class="device-note">
+          <span class="dot-green"></span>
+          Signed universal Android Release APK · Works on all Android phones (arm64, armv7, x86_64).
+        </p>
+      </section>
+
+      <!-- Screenshot Showcase Carousel -->
+      <section class="section">
+        <div class="section-head">
+          <h2>App Preview</h2>
+          <span class="section-sub">Scroll to explore screens</span>
+        </div>
+
+        <div class="screenshots-scroll">
+          <!-- Phone 1: Greeting Home -->
+          <div class="phone-card">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="mock-hero">
+                <div class="mock-hero-title">Good morning, User</div>
+                <div class="mock-hero-sub">3 of 5 done today (60%)</div>
+                <div class="mock-bar"><div class="mock-bar-fill" style="width:60%"></div></div>
+              </div>
+              <div class="mock-group mock-indigo">
+                <div class="mock-group-head">
+                  <span>↻ Daily</span>
+                  <span class="mock-badge indigo-b">2/3</span>
+                </div>
+                <div class="mock-row done"><span class="box checked-i"></span>Revise 30 min DSA <em class="streak">🔥 5d</em></div>
+                <div class="mock-row done"><span class="box checked-i"></span>Read 20 pages</div>
+                <div class="mock-row"><span class="box box-i"></span>Git commit &amp; push</div>
+              </div>
+              <div class="mock-group mock-amber">
+                <div class="mock-group-head">
+                  <span>☀ Today</span>
+                  <span class="mock-badge amber-b">1/2</span>
+                </div>
+                <div class="mock-row done"><span class="box checked-a"></span>Finish REST API tests</div>
+                <div class="mock-row"><span class="box box-a"></span>Spam classifier <em class="tag-mini">ML</em></div>
+              </div>
+            </div>
+            <div class="phone-caption">Daily &amp; Today Focus</div>
+          </div>
+
+          <!-- Phone 2: Home Screen 4x4 Interactive Widgets -->
+          <div class="phone-card">
+            <div class="phone-notch"></div>
+            <div class="phone-screen wallpaper-bg">
+              <div class="mock-widget w-emerald">
+                <div class="mock-w-head">
+                  <span class="w-dot e-dot">★</span>
+                  <span class="w-title e-text">ML Projects</span>
+                  <span class="w-pill e-pill">2/5</span>
+                </div>
+                <div class="mock-w-bar e-track"><div class="e-fill" style="width:40%"></div></div>
+                <div class="mock-row done"><span class="box checked-e"></span>Spam email classifier</div>
+                <div class="mock-row done"><span class="box checked-e"></span>House price prediction</div>
+                <div class="mock-row"><span class="box box-e"></span>Movie recommender</div>
+                <div class="mock-row"><span class="box box-e"></span>Digit recognizer (CNN)</div>
+                <div class="mock-ring e-ring"><span>40%</span></div>
+              </div>
+              <div class="mock-widget w-rose">
+                <div class="mock-w-head">
+                  <span class="w-dot r-dot">I</span>
+                  <span class="w-title r-text">Today</span>
+                  <span class="w-pill r-pill">3/5</span>
+                </div>
+                <div class="mock-row done"><span class="box checked-r"></span>DSA (Daily)</div>
+                <div class="mock-row"><span class="box box-r"></span>Submit DBMS record</div>
+              </div>
+            </div>
+            <div class="phone-caption">Interactive 4×4 Widgets</div>
+          </div>
+
+          <!-- Phone 3: AI Image Capture -->
+          <div class="phone-card">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="mock-topbar">AI Capture</div>
+              <div class="mock-dropzone">
+                <div class="drop-icon">✨</div>
+                <div class="drop-text">Handwritten note scanned</div>
+              </div>
+              <div class="mock-summary">Found 11 tasks in 3 groups</div>
+              <div class="mock-group mock-indigo">
+                <div class="mock-group-head">
+                  <span>Daily Routine</span>
+                  <span class="mock-badge indigo-b">Daily</span>
+                </div>
+                <div class="mock-row"><span class="box checked-i"></span>Solve 2 DSA problems</div>
+                <div class="mock-row"><span class="box checked-i"></span>Read 20 pages</div>
+              </div>
+              <div class="mock-group mock-emerald">
+                <div class="mock-group-head">
+                  <span>ML Projects</span>
+                  <span class="mock-badge emerald-b">List</span>
+                </div>
+                <div class="mock-row"><span class="box checked-e"></span>Spam email classifier</div>
+                <div class="mock-row"><span class="box checked-e"></span>Sentiment analysis app</div>
+              </div>
+            </div>
+            <div class="phone-caption">AI Image-to-Task Scan</div>
+          </div>
+
+          <!-- Phone 4: Collapsible Lists -->
+          <div class="phone-card">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="mock-topbar">Lists</div>
+              <div class="mock-accordion">
+                <div class="acc-head"><span class="dot e-dot-sm"></span><strong>ML Projects</strong><span class="mock-badge emerald-b">2/5 ▾</span></div>
+                <div class="mock-bar"><div class="e-fill" style="width:40%"></div></div>
+              </div>
+              <div class="mock-accordion">
+                <div class="acc-head"><span class="dot r-dot-sm"></span><strong>Verbal Ability</strong><span class="mock-badge rose-b">0/11 ▾</span></div>
+                <div class="mock-bar"><div class="r-fill" style="width:0%"></div></div>
+              </div>
+              <div class="mock-accordion open">
+                <div class="acc-head"><span class="dot b-dot-sm"></span><strong>Quantitative Apt.</strong><span class="mock-badge blue-b">1/12 ▴</span></div>
+                <div class="mock-bar"><div class="b-fill" style="width:8%"></div></div>
+                <div class="mock-row"><span class="box box-b"></span>Number System</div>
+                <div class="mock-row done"><span class="box checked-b"></span>Percentages</div>
+                <div class="mock-row"><span class="box box-b"></span>Profit &amp; Loss</div>
+              </div>
+            </div>
+            <div class="phone-caption">Collapsible Lists</div>
+          </div>
+
+          <!-- Phone 5: My Collection -->
+          <div class="phone-card">
+            <div class="phone-notch"></div>
+            <div class="phone-screen">
+              <div class="mock-hero">
+                <div class="mock-hero-title">My Collection</div>
+                <div class="mock-hero-sub">Reels, videos, links &amp; notes</div>
+              </div>
+              <div class="mock-col-stats">
+                <span><strong>12</strong> Total</span>
+                <span><strong>4</strong> New</span>
+                <span><strong>5</strong> Active</span>
+                <span><strong>3</strong> Done</span>
+              </div>
+              <div class="mock-saved-card">
+                <div class="saved-plat yt">YouTube</div>
+                <strong>System Design Crash Course</strong>
+                <div class="saved-tags"><span>#backend</span><span>#prep</span></div>
+              </div>
+              <div class="mock-saved-card">
+                <div class="saved-plat ig">Instagram</div>
+                <strong>10 UI Design Tips Reel</strong>
+                <div class="saved-tags"><span>#design</span><span>#flutter</span></div>
+              </div>
+            </div>
+            <div class="phone-caption">Offline My Collection</div>
+          </div>
+        </div>
+      </section>
+
+      <!-- Two-Column Play Store Content -->
+      <div class="content-grid">
+        <div class="content-main">
+          <!-- About this app -->
+          <section class="card section">
+            <div class="section-head">
+              <h2>About this app</h2>
+            </div>
+            <p class="about-lead">
+              <strong>PocketPlan</strong> is a fast, personal-use AI task manager and saved-links organizer built for students and developers. Snap any handwritten note, timetable, screenshot, or Priority Matrix and turn it into clean, actionable checklists in seconds.
+            </p>
+            <ul class="feature-list">
+              <li><strong>AI Image-to-Task Scan:</strong> Upload up to 3 images using Groq Vision (<code>qwen/qwen3.8-27b</code>). Automatically groups items into <em>Daily</em>, <em>Today</em>, or separate <em>Lists</em> — review &amp; rename inline before saving.</li>
+              <li><strong>Daily Habits &amp; Streaks:</strong> Repeating habits auto-reset every morning and track consecutive streaks. Finished yesterday's one-off <em>Today</em> tasks clean up automatically; unfinished ones stay in <em>From Earlier</em>.</li>
+              <li><strong>Synced List → Today Scheduling:</strong> Pick a date for any List task — it stays inside its List <em>and</em> mirrors in Today. Checking it off in either place updates both instantly.</li>
+              <li><strong>Interactive 4×4 Home Screen Widgets:</strong> Place <em>PocketPlan Today</em> (includes Daily habits!) and <strong>multiple independent <em>Pinned List</em> widgets</strong>. Tick checkboxes directly from your home screen with auto-scaling text and circular progress rings.</li>
+              <li><strong>Share to PocketPlan:</strong> Share any Instagram reel, YouTube video, website link, or screenshot from other apps directly into <em>My Collection</em> or <em>Today</em>.</li>
+              <li><strong>My Collection (Offline):</strong> Organize saved links, notes, tags, statuses (<em>Not Started</em>, <em>In Progress</em>, <em>Completed</em>), and compressed screenshots — 100% private in local storage.</li>
+            </ul>
+            <div class="chip-row">
+              <span class="chip">Productivity</span>
+              <span class="chip">AI Vision</span>
+              <span class="chip">Offline-first</span>
+              <span class="chip">Android Widgets</span>
+              <span class="chip">Open Personal Build</span>
+            </div>
+          </section>
+
+          <!-- What's New -->
+          <section class="card section">
+            <div class="section-head">
+              <h2>What's new</h2>
+              <span class="section-sub">Version 1.0.0</span>
+            </div>
+            <ul class="whatsnew-list">
+              <li>Interactive checkboxes directly on Android Home Screen widgets</li>
+              <li>Dynamic circular progress rings &amp; auto-scaling widget fonts</li>
+              <li>Multiple independent Pinned List widgets with picker screen</li>
+              <li>Collapsible dropdown List cards with zero-scroll browsing</li>
+              <li>Auto-cleanup of yesterday's finished Today tasks</li>
+              <li>Personalized greeting header + raised center ✨ Scan button</li>
+              <li>Share Sheet integration from Instagram, YouTube, Chrome &amp; Gallery</li>
+            </ul>
+          </section>
+
+          <!-- How to Install APK -->
+          <section class="card section">
+            <div class="section-head">
+              <h2>How to install on Android</h2>
+            </div>
+            <ol class="install-steps">
+              <li>
+                <span class="step-num">1</span>
+                <div>
+                  <strong>Tap Download APK</strong>
+                  <p>Save <code>PocketPlan.apk</code> to your Android phone.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">2</span>
+                <div>
+                  <strong>Allow unknown apps</strong>
+                  <p>Open the downloaded file and allow your browser to install apps when prompted.</p>
+                </div>
+              </li>
+              <li>
+                <span class="step-num">3</span>
+                <div>
+                  <strong>Set up &amp; pin widgets</strong>
+                  <p>Add your Groq API key in <em>Settings</em>, then long-press your home screen → <em>Widgets</em> → add <em>PocketPlan Today</em> or <em>Pinned List</em>.</p>
+                </div>
+              </li>
+            </ol>
+          </section>
+        </div>
+
+        <!-- Sidebar Info (Play Store style) -->
+        <aside class="content-side">
+          <section class="card section">
+            <h2>Data safety</h2>
+            <p class="side-text">
+              Your tasks, notes, screenshots, and saved collection live privately on your device.
+            </p>
+            <div class="safety-item">
+              <span class="safety-icon">🔒</span>
+              <div>
+                <strong>No account or cloud sync</strong>
+                <p>Zero logins, zero tracking, zero ads.</p>
+              </div>
+            </div>
+            <div class="safety-item">
+              <span class="safety-icon">🗝️</span>
+              <div>
+                <strong>Your own Groq API key</strong>
+                <p>Only uploaded scan images are sent to Groq when you tap Extract.</p>
+              </div>
+            </div>
+            <div class="safety-item">
+              <span class="safety-icon">💾</span>
+              <div>
+                <strong>JSON Backup &amp; Export</strong>
+                <p>Export or restore all tasks and collection data anytime.</p>
+              </div>
+            </div>
+          </section>
+
+          <section class="card section">
+            <h2>App info</h2>
+            <dl class="info-list">
+              <div><dt>Version</dt><dd>1.0.0</dd></div>
+              <div><dt>Platform</dt><dd>Android (Flutter)</dd></div>
+              <div><dt>Package</dt><dd><code>com.aitodo.aitodo</code></dd></div>
+              <div><dt>APK Size</dt><dd>52.0 MB (release)</dd></div>
+              <div><dt>AI Model</dt><dd><code>qwen/qwen3.8-27b</code></dd></div>
+              <div><dt>Widgets</dt><dd>Today &amp; Pinned Lists</dd></div>
+            </dl>
+          </section>
+        </aside>
+      </div>
+    </main>
+
+    <footer class="footer">
+      <p>PocketPlan — Built for fast, clutter-free daily planning.</p>
+    </footer>
+
+    <div id="toast" class="toast" role="status" aria-live="polite"></div>
+    <script src="./script.js"></script>
+  </body>
+</html>
