@@ -6,7 +6,7 @@ Play Store–style landing page for **PocketPlan**, a personal AI-powered task m
 
 Download the latest release directly from GitHub Releases:
 
-**[Download PocketPlan v1.0.0 APK (18.5 MB, arm64)](https://github.com/VISHNU2407-hub/Pocket-Plan/releases/download/v1.0.0/PocketPlan.apk)**
+**[Download PocketPlan v1.0.0 APK (33.5 MB, universal)](https://github.com/VISHNU2407-hub/Pocket-Plan/releases/download/v1.0.0/PocketPlan.apk)**
 
 ## What's Inside
 
